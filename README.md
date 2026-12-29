@@ -9,4 +9,4 @@ Prototipos interactivos de capacitación. Cada archivo funciona solo, sin intern
 | B03 | Rewards | `B03.html` |
 | B04 | Cobrar: efectivo, tarjeta y Rewards | `B04.html` |
 
-Versión de trabajo, por aprobar. Los datos y precios son de ejemplo. Uso interno.
+Versión de trabajo, por aprobar. Los datos y precios son de ejemplo.
